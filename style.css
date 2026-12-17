@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f2;
+    color: #263b2b;
+}
+
+/* NAVBAR */
+header {
+    background: #174b2b;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #a9e68d;
+}
+
+/* HERO */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+        linear-gradient(rgba(10, 50, 25, 0.75),
+        rgba(10, 50, 25, 0.75)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600")
+        center/cover;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #b9ec9c;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a9e68d;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #73ad43;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #568c2d;
+}
+
+/* JUDUL */
+.judul {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.judul h2 {
+    font-size: 32px;
+    color: #174b2b;
+    margin-bottom: 12px;
+}
+
+.judul p {
+    color: #777;
+}
+
+/* TENTANG */
+.tentang {
+    padding: 80px 8%;
+}
+
+.fitur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.fitur-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.fitur-card:hover {
+    transform: translateY(-7px);
+}
+
+.fitur-card h3 {
+    color: #225a32;
+    margin-bottom: 15px;
+}
+
+.fitur-card p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* PRODUK */
+.produk {
+    padding: 80px 8%;
+    background: #eaf2e5;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produk-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-7px);
+}
+
+.produk-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.produk-info {
+    padding: 22px;
+}
+
+.produk-info h3 {
+    color: #225a32;
+    margin-bottom: 12px;
+}
+
+.produk-info p {
+    color: #777;
+    line-height: 1.6;
+}
+
+/* KONTAK */
+.kontak {
+    background: #174b2b;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.kontak h2 {
+    margin-bottom: 15px;
+}
+
+.kontak p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background: #10351e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .fitur,
+    .produk-container {
+        grid-template-columns: 1fr;
+    }
+}
