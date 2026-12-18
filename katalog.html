@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog - Kelompok Tani Makmur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <h2>🌾 Tani Makmur</h2>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="dokumentasi.html">Dokumentasi</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="katalog-container">
+
+    <section class="katalog-judul">
+        <h1>Katalog Hasil Pertanian</h1>
+        <p>
+            Kenali berbagai hasil pertanian
+            dari Kelompok Tani Makmur.
+        </p>
+    </section>
+
+    <section class="katalog-filter">
+
+        <input
+            type="text"
+            id="cariProduk"
+            placeholder="Cari nama produk..."
+        >
+
+        <select id="filterKategori">
+            <option value="semua">Semua Kategori</option>
+            <option value="Padi">Padi</option>
+            <option value="Palawija">Palawija</option>
+            <option value="Sayuran">Sayuran</option>
+        </select>
+
+    </section>
+
+    <section id="daftarProduk" class="katalog-grid">
+    </section>
+
+    <p id="produkKosong"></p>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Kelompok Tani Makmur</p>
+    <p>Bersama membangun pertanian Indonesia.</p>
+</footer>
+
+<script src="katalog.js"></script>
+
+</body>
+</html>
