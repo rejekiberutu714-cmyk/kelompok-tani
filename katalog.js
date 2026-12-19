@@ -1,96 +1,77 @@
 
-const produkPertanian = [
+const produk = [
     {
-        id: 1,
-        nama_produk: "Beras",
+        nama: "Padi",
         kategori: "Padi",
-        deskripsi: "Hasil pertanian berupa beras berkualitas."
+        deskripsi: "Tanaman pangan utama yang menghasilkan beras.",
+        gambar: "documentasi/padi2.jpeg"
     },
     {
-        id: 2,
-        nama_produk: "Jagung",
+        nama: "Buah Naga",
         kategori: "Palawija",
-        deskripsi: "Tanaman palawija hasil budidaya petani."
+        deskripsi: "Buah hasil pertanian yang kaya manfaat.",
+        gambar: "documentasi/buahnaga.jpeg"
     },
     {
-        id: 3,
-        nama_produk: "Sayuran",
-        kategori: "Sayuran",
-        deskripsi: "Berbagai jenis sayuran hasil pertanian."
-    },
-    {
-        id: 4,
-        nama_produk: "Padi",
-        kategori: "Padi",
-        deskripsi: "Tanaman pangan utama yang dibudidayakan."
-    },
-    {
-        id: 5,
-        nama_produk: "Kacang Tanah",
+        nama: "Kopi",
         kategori: "Palawija",
-        deskripsi: "Tanaman palawija yang memiliki banyak manfaat."
+        deskripsi: "Tanaman perkebunan yang menghasilkan biji kopi.",
+        gambar: "documentasi/kopi2.jpeg"
     },
     {
-        id: 6,
-        nama_produk: "Cabai",
-        kategori: "Sayuran",
-        deskripsi: "Hasil pertanian berupa tanaman cabai."
+        nama: "Buah Naga",
+        kategori: "Palawija",
+        deskripsi: "Hasil pertanian buah naga dari kelompok tani.",
+        gambar: "documentasi/buahnaga1.jpeg"
+    },
+    {
+        nama: "Pisang",
+        kategori: "Palawija",
+        deskripsi: "Buah pisang hasil pertanian kelompok tani.",
+        gambar: "documentasi/pisang2.jpeg"
+    },
+    {
+        nama: "hasil pertanian kopi",
+        kategori: "Palawija",
+        deskripsi: "Buah kopi hasil pertanian kelompok tani.",
+        gambar: "documentasi/kopi3.jpeg"
     }
 ];
 
-const inputCari = document.getElementById("cariProduk");
-const selectKategori = document.getElementById("filterKategori");
-const wadahProduk = document.getElementById("daftarProduk");
+const daftarProduk = document.getElementById("daftarProduk");
+const cariProduk = document.getElementById("cariProduk");
+const filterKategori = document.getElementById("filterKategori");
 const produkKosong = document.getElementById("produkKosong");
 
-function tampilkanProduk(data) {
-    wadahProduk.innerHTML = "";
+function tampilkanProduk() {
+    const kataKunci = cariProduk.value.toLowerCase();
+    const kategori = filterKategori.value;
 
-    if (data.length === 0) {
-        produkKosong.textContent = "Produk tidak ditemukan.";
-        return;
-    }
-
-    produkKosong.textContent = "";
-
-    data.forEach(item => {
-        const kartu = document.createElement("div");
-
-        kartu.className = "katalog-card";
-
-       kartu.innerHTML = `
-    <div class="katalog-icon">🌾</div>
-    <div class="katalog-info">
-        <span>${item.kategori}</span>
-        <h3>${item.nama_produk}</h3>
-        <p>${item.deskripsi}</p>
-    </div>
-`;
-
-        wadahProduk.appendChild(kartu);
-    });
-}
-
-function filterProduk() {
-    const kataKunci = inputCari.value.toLowerCase();
-    const kategori = selectKategori.value;
-
-    const hasil = produkPertanian.filter(item => {
-        const cocokNama = item.nama_produk
-            .toLowerCase()
-            .includes(kataKunci);
-
-        const cocokKategori =
-            kategori === "semua" ||
-            item.kategori === kategori;
-
-        return cocokNama && cocokKategori;
+    const hasil = produk.filter(item => {
+        return item.nama.toLowerCase().includes(kataKunci) &&
+            (kategori === "semua" || item.kategori === kategori);
     });
 
-    tampilkanProduk(hasil);
+    daftarProduk.innerHTML = "";
+
+    hasil.forEach(item => {
+        daftarProduk.innerHTML += `
+            <div class="katalog-card">
+                <img src="${item.gambar}" alt="${item.nama}">
+                <div class="katalog-info">
+                    <h3>${item.nama}</h3>
+                    <span>${item.kategori}</span>
+                    <p>${item.deskripsi}</p>
+                </div>
+            </div>
+        `;
+    });
+
+    produkKosong.textContent =
+        hasil.length === 0 ? "Produk tidak ditemukan." : "";
 }
 
-inputCari.addEventListener("input", filterProduk);
-selectKategori.addEventListener("change", filterProduk);
+cariProduk.addEventListener("input", tampilkanProduk);
+filterKategori.addEventListener("change", tampilkanProduk);
 
-tampilkanProduk(produkPertanian);
+tampilkanProduk();

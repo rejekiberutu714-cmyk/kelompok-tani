@@ -1,138 +1,120 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Kelompok Tani Makmur</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <!-- Logo dan navigasi -->
-    </header>
-
-    <main>
-
-        <section class="hero">
-            <!-- Judul, slogan, foto, dan tombol -->
-        </section>
-
-        <section class="keunggulan">
-            <!-- Tiga keunggulan kelompok tani -->
-        </section>
-
-        <section class="produk">
-            <!-- Tiga produk dari JavaScript -->
-        </section>
-
-    </main>
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kelompok Tani Makmur</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-
-<body>
-
+    <!-- NAVBAR -->
     <header>
         <nav class="navbar">
-            <div class="logo">🌾 Tani Makmur</div>
+            <h2>🌾 Tani Makmur</h2>
 
-            <ul class="nav-links">
-                <li><a href="#beranda">Beranda</a></li>
-                <li><a href="#keunggulan">Tentang Kami</a></li>
-                <li><a href="#produk">Produk</a></li>
-                <li><a href="#kontak">Kontak</a></li>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+                 <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="fitur.html">Fitur</a></li>
+
             </ul>
         </nav>
     </header>
 
-    <main>
+    <!-- BERANDA -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <p class="subtitle">SELAMAT DATANG DI WEBSITE KAMI</p>
 
-        <section class="hero" id="beranda">
-            <div class="hero-content">
-                <p class="label">🌱 Pertanian Bersama, Hasil Lebih Baik</p>
+            <h1>
+                Kelompok Tani <span>Makmur</span>
+            </h1>
 
-                <h1>
-                    Membangun Pertanian
-                    <span>Yang Lebih Sejahtera</span>
-                </h1>
+            <p>
+                Bersama membangun pertanian yang maju,
+                mandiri, dan menghasilkan produk berkualitas
+                untuk masa depan yang lebih baik.
+            </p>
 
+            <a href="#produk" class="btn">Lihat Produk</a>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="tentang" id="tentang">
+        <div class="judul">
+            <h2>Tentang Kelompok Kami</h2>
+            <p>Membangun pertanian melalui kebersamaan.</p>
+        </div>
+
+        <div class="fitur">
+
+            <div class="fitur-card">
+                <h3>🌱 Pertanian tradisional</h3>
                 <p>
-                    Kelompok Tani Makmur hadir untuk meningkatkan
-                    kualitas pertanian, mempererat kebersamaan petani,
-                    dan menghasilkan produk pertanian berkualitas.
+                    Menggunakan metode pertanian tradisional yang ramah lingkungan  .
                 </p>
-
-                <a href="#produk" class="btn">Lihat Produk Kami →</a>
-            </div>
-        </section>
-
-        <section class="keunggulan" id="keunggulan">
-            <div class="section-title">
-                <p>TENTANG KAMI</p>
-                <h2>Mengapa Memilih Kami?</h2>
-                <span>Bersama membangun pertanian yang maju dan mandiri.</span>
             </div>
 
-            <div class="keunggulan-container">
-
-                <div class="feature-card">
-                    <div class="feature-icon">🌱</div>
-                    <h3>Petani Berkualitas</h3>
-                    <p>Mengembangkan kemampuan petani melalui
-                    pengetahuan dan pengalaman pertanian.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">🤝</div>
-                    <h3>Gotong Royong</h3>
-                    <p>Membangun kerja sama dan kebersamaan
-                    antaranggota kelompok tani.</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">🌾</div>
-                    <h3>Hasil Berkualitas</h3>
-                    <p>Menghasilkan produk pertanian yang
-                    berkualitas dan bermanfaat.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="produk" id="produk">
-            <div class="section-title">
-                <p>HASIL PERTANIAN</p>
-                <h2>Produk Unggulan Kami</h2>
-                <span>Berbagai hasil pertanian dari Kelompok Tani Makmur.</span>
+            <div class="fitur-card">
+                <h3>🤝 Kebersamaan</h3>
+                <p>
+                    Mengutamakan kerja sama dan
+                    gotong royong antarpetani.
+                </p>
             </div>
 
-            <div class="produk-container" id="daftar-produk">
-                <!-- Produk dari JavaScript -->
+            <div class="fitur-card">
+                <h3>🌾 Hasil Berkualitas</h3>
+                <p>
+                    Menghasilkan produk pertanian
+                    yang bermanfaat bagi masyarakat.
+                </p>
             </div>
-        </section>
 
+        </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="produk" id="produk">
+        <div class="judul">
+            <h2>Produk Pertanian</h2>
+            <p>Hasil pertanian unggulan Kelompok Tani Makmur.</p>
+        </div>
+
+        <div class="produk-container" id="daftar-produk">
+        </div>
+    </section>
+
+         <!-- KONTAK -->
         <section class="kontak" id="kontak">
-            <h2>Mari Bertumbuh Bersama Kami!</h2>
-            <p>Kelompok Tani Makmur, bersama membangun masa depan pertanian.</p>
-            <a href="mailto:kelompoktanimakmur@gmail.com" class="btn">
-                Hubungi Kami
-            </a>
-        </section>
+        <h2>bersama tani hidupkan negeri</h2>
 
-    </main>
+        <p>
+            Mari bersama membangun pertanian
+            yang lebih maju dan sejahtera.
+        </p>
 
+        
+            
+        </a>
+    </section>
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Kelompok Tani Makmur. Semua Hak Dilindungi.</p>
-        <p>🌾 Bersama Petani, Membangun Negeri.</p>
+        <p>© 2026 Kelompok Tani Makmur</p>
+        <p>Bersama Petani, Membangun Negeri 🌾</p>
     </footer>
 
-    <script src="assets/js/script.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
